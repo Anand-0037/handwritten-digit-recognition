@@ -1,4 +1,9 @@
 handwritten-digit.keras
 *.keras
 venv/
+.python-version
+__pycache__/
+.venv/
 
+config.bat
+node_modules
